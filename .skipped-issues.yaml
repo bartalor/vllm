@@ -1,0 +1,76 @@
+- number: 34752
+  reason: 'assigned to maintainer hmellor, PR #47100 in flight'
+- number: 28407
+  reason: 'swarmed: 6+ open/closed PRs, poached'
+- number: 31414
+  reason: 'swarmed: 8+ PRs, poached'
+- number: 30075
+  reason: 'swarmed, open PR #45050 recent'
+- number: 32268
+  reason: 'assigned robertgshaw2-redhat, open PR #45821'
+- number: 21948
+  reason: assigned robertgshaw2-redhat, multiple PRs
+- number: 19817
+  reason: assigned ProExpertProg, huge scope
+- number: 48765
+  reason: 'open PR #48812 filed 6h ago'
+- number: 47557
+  reason: 3 open PRs
+- number: 39762
+  reason: stale, one prior closed PR; low signal
+- number: 39854
+  reason: vague ("None" env, single sentence), going stale
+- number: 39581
+  reason: 2 open PRs
+- number: 39814
+  reason: needs sm100 hardware
+- number: 48493
+  reason: rathodkunj2005 has tested patch, asked to open PR
+- number: 48503
+  reason: 3 PRs in flight
+- number: 48702
+  reason: 'PR #48706 open'
+- number: 47907
+  reason: 'PR #47955 open'
+- number: 47906
+  reason: 'PR #47909 open'
+- number: 47986
+  reason: 'PR #48001 open'
+- number: 48621
+  reason: 'PRs #48623 and #48629 open'
+- number: 44827
+  reason: needs 2×8 H800 TP=16 to repro
+- number: 45884
+  reason: each has 1-2 open PRs
+- number: 45500
+  reason: each has 1-2 open PRs
+- number: 45496
+  reason: each has 1-2 open PRs
+- number: 45492
+  reason: each has 1-2 open PRs
+- number: 45469
+  reason: each has 1-2 open PRs
+- number: 45462
+  reason: each has 1-2 open PRs
+- number: 45380
+  reason: each has 1-2 open PRs
+- number: 45373
+  reason: each has 1-2 open PRs
+- number: 45920
+  reason: 'PR #45930 open'
+- number: 45742
+  reason: 3 open PRs
+- number: 45079
+  reason: closed PR, unmerged, low signal
+- number: 45174
+  reason: closed PR by same author
+- number: 45014
+  reason: 'PR #45015 open'
+- number: 45987
+  reason: 'PR #45992 open'
+- number: 44879
+  reason: 'PR #45038 open'
+- number: 37253
+  reason: going stale, low priority
+- number: 39762
+  reason: working as designed per maintainer chaunceyjiang
