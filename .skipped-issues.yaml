@@ -86,3 +86,29 @@
   reason: vague screenshots-only report, likely docs clarification not bug
 - number: 36432
   reason: fix belongs in HF Qwen3.5 chat_template.jinja, not vLLM
+- number: 32685
+  reason: assigned lfopensource since Jan
+- number: 34948
+  reason: needs 8xH200 + 397B FP8 model to repro
+- number: 41663
+  reason: needs Intel Arc Pro B70 XPU
+- number: 40604
+  reason: needs 8xB200
+- number: 45293
+  reason: vague report, no traceback, needs T4
+- number: 30135
+  reason: needs Blackwell SM120 (RTX PRO 6000)
+- number: 45036
+  reason: RFC roadmap, not a pick-up-and-finish issue
+- number: 15658
+  reason: maintainer aarnphm working on separate parser library
+- number: 5543
+  reason: reframed by Sunt-ing as attention reduction-order nondeterminism, WAD under VLLM_BATCH_INVARIANT
+- number: 13792
+  reason: swarmed with 5+ pickup requests, no finished PR
+- number: 8581
+  reason: claimed by NJX-njx, requires CUDA kernel
+- number: 19668
+  reason: 27 comments, generic TimeoutError catch-all
+- number: 16353
+  reason: maintainer parked ("focus on other issues first")
