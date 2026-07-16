@@ -74,3 +74,15 @@
   reason: going stale, low priority
 - number: 39762
   reason: working as designed per maintainer chaunceyjiang
+- number: 45785
+  reason: needs DeepSeek-V4-Flash + Mooncake KV store + MTP, hardware-gated
+- number: 44181
+  reason: needs 2 nodes x 16 H100 to repro
+- number: 42363
+  reason: needs Kimi-K2.6 (huge model), hardware-gated
+- number: 35519
+  reason: needs Blackwell + ARM64 (GB10 DGX Spark)
+- number: 39981
+  reason: vague screenshots-only report, likely docs clarification not bug
+- number: 36432
+  reason: fix belongs in HF Qwen3.5 chat_template.jinja, not vLLM
